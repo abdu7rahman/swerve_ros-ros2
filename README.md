@@ -21,7 +21,7 @@ arduino/
   swerve_drive_microros/            ESC + steering driver (port of swerve_ros_sub.ino)
 ```
 
-You need one of the two sketches, not both:
+One of the two sketches is required, not both:
 
 - **Kinematics on the host** — run `swerve_controller`, flash
   `swerve_drive_microros`. Easier to tune, since the geometry lives in a YAML file.
@@ -138,11 +138,11 @@ Mega, so nothing in these sketches needs renumbering.
 > 5 V logic need level shifters, and feeding 5 V into a 3.3 V pin will damage the
 > board. Check each connection before powering up.
 
-### If you must stay on the Mega
+### Staying on the Mega
 
-Keep ROS 1 on that board, or bridge it: run a small serial protocol of your own
-between the Mega and a host-side ROS 2 node. That is more work than swapping the
-board, which is why the board swap is the recommendation here.
+Keep ROS 1 on that board, or bridge it with a small custom serial protocol
+between the Mega and a host-side ROS 2 node. That is more work than swapping
+the board, which is why the board swap is recommended.
 
 ## What changed from ROS 1
 
